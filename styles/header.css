@@ -1,0 +1,47 @@
+/* --- HEADER (Layout Empilhado) --- */
+.app-header {
+    display: flex;
+    flex-direction: column; /* Empilha o título e o slogan */
+    align-items: center;    /* Centraliza horizontalmente */
+    gap: 8px; /* Espaço vertical entre o título e o slogan */
+    width: 100%;
+    margin-bottom: 16px; 
+}
+
+/* Bloco do Título (Ícone + H1 lado a lado) */
+.header-texto {
+    display: flex;
+    flex-direction: row; /* Ícone e H1 ficam lado a lado */
+    align-items: center; /* Alinha eles verticalmente */
+    gap: 16px; /* Espaço entre o ícone e o H1 */
+}
+
+/* Estilo para o novo ícone SVG do header */
+.header-icon {
+    flex-shrink: 0;
+    color: var(--cor-primaria); /* Aplica a cor principal ao ícone */
+}
+
+.app-header h1 {
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    font-size: 28px;
+    color: var(--preto);
+    line-height: 1.2;
+}
+
+/* Bloco do Slogan */
+.slogan-container {
+    width: 100%;
+    text-align: center; /* Centraliza o texto do slogan */
+}
+
+.tagline {
+    font-family: var(--fonte-principal);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--cinza-texto);
+    margin: 0 auto; 
+    white-space: nowrap; /* MUDANÇA: Impede a quebra de linha */
+}

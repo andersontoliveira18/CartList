@@ -1,0 +1,23 @@
+{
+    "slogan": "Fini les \"c'était quoi déjà ?\" au supermarché.",
+    "form_placeholder_item": "Saisir l'article",
+    "form_button_save": "Enregistrer l'article",
+    "list_title": "Articles",
+    "list_button_sort": "Trier A-Z",
+    "list_button_clear": "Tout effacer",
+    "manager_select_default": "Sélectionner une liste",
+    "manager_button_load": "Charger",
+    "manager_button_delete": "Supprimer",
+    "manager_button_save": "Sauvegarder la Liste",
+    "empty_list_message": "Votre liste de courses est vide.",
+    "footer_text": "CartList © 2024",
+    "alert_empty_item": "Veuillez saisir un article !",
+    "confirm_delete_item": "Êtes-vous sûr de vouloir supprimer l'article \"{itemName}\" ?",
+    "confirm_clear_list": "Êtes-vous sûr de vouloir supprimer tous les articles de la liste ?",
+    "prompt_save_list": "Saisissez un nom pour sauvegarder la liste actuelle :",
+    "alert_empty_list_name": "Le nom de la liste ne peut pas être vide.",
+    "alert_cannot_save_empty_list": "Impossible de sauvegarder une liste vide.",
+    "alert_list_saved": "Liste \"{listName}\" sauvegardée avec succès !",
+    "alert_list_loaded": "Liste \"{listName}\" chargée !",
+    "alert_list_deleted": "Liste \"{listName}\" supprimée !"
+}

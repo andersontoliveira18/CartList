@@ -1,0 +1,23 @@
+{
+    "slogan": "सुपरमार्केट में अब और \"वह क्या था?\" नहीं।",
+    "form_placeholder_item": "आइटम दर्ज करें",
+    "form_button_save": "आइटम सहेजें",
+    "list_title": "आइटम",
+    "list_button_sort": "क्रमबद्ध करें A-Z",
+    "list_button_clear": "सब साफ़ करें",
+    "manager_select_default": "एक सूची चुनें",
+    "manager_button_load": "लोड करें",
+    "manager_button_delete": "हटाएं",
+    "manager_button_save": "सूची सहेजें",
+    "empty_list_message": "आपकी खरीदारी की सूची खाली है।",
+    "footer_text": "CartList © 2025",
+    "alert_empty_item": "कृपया एक आइटम दर्ज करें!",
+    "confirm_delete_item": "क्या आप वाकई आइटम \"{itemName}\" को हटाना चाहते हैं?",
+    "confirm_clear_list": "क्या आप वाकई सूची से सभी आइटम हटाना चाहते हैं?",
+    "prompt_save_list": "वर्तमान सूची को सहेजने के लिए एक नाम दर्ज करें:",
+    "alert_empty_list_name": "सूची का नाम खाली नहीं हो सकता।",
+    "alert_cannot_save_empty_list": "खाली सूची को सहेजा नहीं जा सकता।",
+    "alert_list_saved": "सूची \"{listName}\" सफलतापूर्वक सहेजी गई!",
+    "alert_list_loaded": "सूची \"{listName}\" लोड हो गई!",
+    "alert_list_deleted": "सूची \"{listName}\" हटा दी गई!"
+}

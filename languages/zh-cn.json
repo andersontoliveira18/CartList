@@ -1,0 +1,23 @@
+{
+    "slogan": "在超市里不再问“那是什么来着？”",
+    "form_placeholder_item": "输入项目",
+    "form_button_save": "保存项目",
+    "list_title": "项目",
+    "list_button_sort": "排序 A-Z",
+    "list_button_clear": "全部清除",
+    "manager_select_default": "选择一个列表",
+    "manager_button_load": "加载",
+    "manager_button_delete": "删除",
+    "manager_button_save": "保存列表",
+    "empty_list_message": "您的购物清单是空的。",
+    "footer_text": "CartList © 2024",
+    "alert_empty_item": "请输入一个项目！",
+    "confirm_delete_item": "您确定要删除项目 “{itemName}” 吗？",
+    "confirm_clear_list": "您确定要删除列表中的所有项目吗？",
+    "prompt_save_list": "输入一个名称以保存当前列表：",
+    "alert_empty_list_name": "列表名称不能为空。",
+    "alert_cannot_save_empty_list": "无法保存空列表。",
+    "alert_list_saved": "列表 “{listName}” 已成功保存！",
+    "alert_list_loaded": "列表 “{listName}” 已加载！",
+    "alert_list_deleted": "列表 “{listName}” 已删除！"
+}

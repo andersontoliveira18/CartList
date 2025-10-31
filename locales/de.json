@@ -1,0 +1,23 @@
+{
+    "slogan": "Schluss mit \"was war das nochmal?\" im Supermarkt.",
+    "form_placeholder_item": "Artikel eingeben",
+    "form_button_save": "Artikel speichern",
+    "list_title": "Artikel",
+    "list_button_sort": "Sortieren A-Z",
+    "list_button_clear": "Alles löschen",
+    "manager_select_default": "Liste auswählen",
+    "manager_button_load": "Laden",
+    "manager_button_delete": "Löschen",
+    "manager_button_save": "Liste speichern",
+    "empty_list_message": "Ihre Einkaufsliste ist leer.",
+    "footer_text": "CartList © 2025",
+    "alert_empty_item": "Bitte geben Sie einen Artikel ein!",
+    "confirm_delete_item": "Sind Sie sicher, dass Sie den Artikel \"{itemName}\" löschen möchten?",
+    "confirm_clear_list": "Sind Sie sicher, dass Sie alle Artikel aus der Liste löschen möchten?",
+    "prompt_save_list": "Geben Sie einen Namen ein, um die aktuelle Liste zu speichern:",
+    "alert_empty_list_name": "Der Listenname darf nicht leer sein.",
+    "alert_cannot_save_empty_list": "Eine leere Liste kann nicht gespeichert werden.",
+    "alert_list_saved": "Liste \"{listName}\" erfolgreich gespeichert!",
+    "alert_list_loaded": "Liste \"{listName}\" geladen!",
+    "alert_list_deleted": "Liste \"{listName}\" gelöscht!"
+}

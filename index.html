@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>CartList - Sua Lista de Compras</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/styles.css" />
+
+  <!-- Favicon atualizado para SVG -->
+  <link rel="icon" type="image/svg+xml" href="./img/cart-icon.svg" />
+  <link rel="apple-touch-icon" href="./img/cart-icon.svg" />
+    
+</head>
+<body>
+  <main>
+    <header class="app-header">
+      
+      <div class="header-texto">
+        <!-- Ícone SVG da Lucide -->
+        <svg class="header-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+        </svg>
+        <h1>CartList</h1>
+      </div>
+      <div class="slogan-container">
+        <p class="tagline" data-i18n-key="slogan"></p>
+      </div>
+    </header>
+    
+    <form id="form-item">
+        <div class="input-container">
+        <input class="input-item" id="input-item" type="text" placeholder="" data-i18n-placeholder="form_placeholder_item" />
+        <input class="input-qtd" id="input-qtd" type="number" min="1" value="1" />
+      </div>
+      <button class="button-item" id="adicionar-item" type="submit" data-i18n-key="form_button_save">Salvar item</button>
+    </form>
+
+    <div class="container-lista">
+      <div class="header-lista">
+        <h2 data-i18n-key="list_title"></h2>
+        <div class="botoes-header">
+          <button class="button-ordenar" id="botao-ordenar" data-i18n-key="list_button_sort"></button>
+          <button class="button-limpar" id="limpar-lista" data-i18n-key="list_button_clear"></button>
+        </div>
+      </div>
+      <hr />
+
+      <div class="gerenciador-listas">
+        <select id="saved-lists-dropdown" data-i18n-option="manager_select_default"></select>
+        <button class="button-secundario" id="carregar-lista" data-i18n-key="manager_button_load"></button>
+        <button class="button-secundario" id="deletar-lista" data-i18n-key="manager_button_delete"></button>
+        <button class="button-salvar" id="salvar-lista" data-i18n-key="manager_button_save"></button>
+      </div>
+
+      <ul id="lista-de-compras"></ul>
+      <p class="mensagem-lista-vazia" data-i18n-key="empty_list_message"></p>
+    </div>
+  </main>
+  
+  <footer id="app-footer">
+    <p data-i18n-key="footer_text"></p>
+    <select id="lang-select">
+      <option value="pt-br">🇧🇷 Português</option>
+      <option value="en">🇬🇧 English</option>
+      <option value="es">🇪🇸 Español</option>
+      <option value="fr">🇫🇷 Français</option>
+      <option value="de">🇩🇪 Deutsch</option>
+      <option value="zh-cn">🇨🇳 中文</option>
+      <option value="hi">🇮🇳 हिन्दी</option>
+    </select>
+  </footer>
+  
+  <script src="index.js" type="module"></script>
+</body>
+</html>

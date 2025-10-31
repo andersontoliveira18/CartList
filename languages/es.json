@@ -1,0 +1,23 @@
+{
+    "slogan": "Se acabó el \"¿qué era?\" en el supermercado.",
+    "form_placeholder_item": "Escriba el artículo",
+    "form_button_save": "Guardar artículo",
+    "list_title": "Artículos",
+    "list_button_sort": "Ordenar A-Z",
+    "list_button_clear": "Limpiar todo",
+    "manager_select_default": "Seleccione una lista",
+    "manager_button_load": "Cargar",
+    "manager_button_delete": "Eliminar",
+    "manager_button_save": "Guardar Lista",
+    "empty_list_message": "Su lista de compras está vacía.",
+    "footer_text": "CartList © 2024",
+    "alert_empty_item": "¡Por favor, ingrese un artículo!",
+    "confirm_delete_item": "¿Está seguro de que desea eliminar el artículo \"{itemName}\"?",
+    "confirm_clear_list": "¿Está seguro de que desea borrar todos los artículos de la lista?",
+    "prompt_save_list": "Escriba un nombre para guardar la lista actual:",
+    "alert_empty_list_name": "El nombre de la lista no puede estar vacío.",
+    "alert_cannot_save_empty_list": "No se puede guardar una lista vacía.",
+    "alert_list_saved": "¡Lista \"{listName}\" guardada con éxito!",
+    "alert_list_loaded": "¡Lista \"{listName}\" cargada!",
+    "alert_list_deleted": "¡Lista \"{listName}\" eliminada!"
+}

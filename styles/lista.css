@@ -1,0 +1,204 @@
+/* Header da Lista (Título + Botão Limpar) */
+.header-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Container para os botões do header */
+.botoes-header {
+    display: flex;
+    gap: 8px;
+}
+
+/* Botão Limpar Tudo */
+.button-limpar {
+    background: none;
+    border: none;
+    color: var(--cinza-texto);
+    font-family: var(--fonte-principal);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 4px 8px;
+    transition: color 0.2s ease;
+}
+
+.button-limpar:hover {
+    color: var(--cor-primaria);
+}
+
+/* Botão Ordenar */
+.button-ordenar {
+    background: none;
+    border: none;
+    color: var(--cinza-texto);
+    font-family: var(--fonte-principal);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 4px 8px;
+    transition: color 0.2s ease;
+    white-space: nowrap; /* Impede que o texto quebre */
+}
+
+/* Gerenciador de Listas Salvas */
+.gerenciador-listas {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 16px;
+    flex-wrap: wrap; /* Permite que os botões quebrem a linha em telas pequenas */
+}
+
+.gerenciador-listas select {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-family: var(--fonte-principal);
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.button-secundario, .button-salvar {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--cor-primaria);
+    font-family: var(--fonte-principal);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button-secundario {
+    background-color: #fff;
+    color: var(--cor-primaria);
+}
+
+.button-secundario:hover {
+    background-color: #fde8e9;
+}
+
+.button-salvar {
+    background-color: var(--cor-primaria);
+    color: var(--neutro);
+}
+
+/* --- ÁREA DA LISTA --- */
+h2 {
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    color: var(--preto); 
+    font-size: 20px;
+    line-height: 32px;
+}
+
+hr {
+    border: none;
+    border-bottom: 2px dotted #ddd; 
+    margin-bottom: 16px; 
+    width: 100%;
+}
+
+p {
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+/* Mensagem de Lista Vazia */
+p.mensagem-lista-vazia {
+    font-size: 16px;
+    color: var(--cinza-texto);
+    width: 100%;
+    text-align: left;
+}
+
+/* Garante que a tagline não seja afetada pelo <p> genérico */
+p.tagline {
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--cinza-texto);
+    text-align: center;
+    margin: 0 auto;
+}
+
+.container-lista {
+    width: 100%;
+}
+
+ul {
+    list-style-type: none;
+    width: 100%;
+}
+
+/* --- ITENS DA LISTA (Checkbox, Lixeira, etc.) --- */
+#lista-de-compras li {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 4px;
+    border-bottom: 1px solid #eee; 
+}
+
+.item-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 8px; /* Espaço entre o item e a lixeira */
+}
+
+.lista-item-container {
+    display: flex;
+    gap: 12px; 
+    align-items: center;
+    flex-grow: 1; 
+    overflow: hidden; 
+}
+
+.lista-item-container p {
+    font-size: 16px;
+    color: #333;
+    word-break: break-word; 
+    flex-grow: 1;
+    line-height: 1.4;
+}
+
+.input-checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--cor-primaria); 
+    cursor: pointer;
+    flex-shrink: 0; 
+}
+
+.texto-data {
+    font-size: 12px;
+    line-height: 20px;
+    color: #777;
+    padding-left: 30px; 
+}
+
+.botao-deletar {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px; /* Padding uniforme */
+    color: var(--cor-primaria); 
+    transition: transform 0.2s ease, color 0.2s ease;
+    flex-shrink: 0; 
+}
+
+.botao-deletar:hover {
+    transform: scale(1.15);
+    color: var(--cor-secundaria); 
+}
+
+.botao-deletar svg {
+    display: block; 
+}

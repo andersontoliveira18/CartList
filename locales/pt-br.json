@@ -1,0 +1,23 @@
+{
+    "slogan": "Chega de \"o que era mesmo?\", no mercado.",
+    "form_placeholder_item": "Digite o item",
+    "form_button_save": "Salvar item",
+    "list_title": "Itens",
+    "list_button_sort": "Ordenar A-Z",
+    "list_button_clear": "Limpar tudo",
+    "manager_select_default": "Selecione uma lista",
+    "manager_button_load": "Carregar",
+    "manager_button_delete": "Deletar",
+    "manager_button_save": "Salvar Lista",
+    "empty_list_message": "Sua lista de compras está vazia.",
+    "footer_text": "CartList © 2025",
+    "alert_empty_item": "Por favor, insira um item!",
+    "confirm_delete_item": "Tem certeza que deseja excluir o item \"{itemName}\"?",
+    "confirm_clear_list": "Tem certeza que deseja apagar todos os itens da lista?",
+    "prompt_save_list": "Digite um nome para salvar a lista atual:",
+    "alert_empty_list_name": "O nome da lista não pode ser vazio.",
+    "alert_cannot_save_empty_list": "Não é possível salvar uma lista vazia.",
+    "alert_list_saved": "Lista \"{listName}\" salva com sucesso!",
+    "alert_list_loaded": "Lista \"{listName}\" carregada!",
+    "alert_list_deleted": "Lista \"{listName}\" deletada."
+}

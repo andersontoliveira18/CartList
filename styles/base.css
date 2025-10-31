@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cor-primaria: #F55B64;
+    --cor-secundaria: #C2373F;
+    --neutro: #F9F9F9;
+    --preto: #131730;
+    --cinza-texto: #555;
+    --fonte-principal: 'Montserrat', sans-serif;
+    --degrade-azul: linear-gradient(180deg, #4A569D 0%, #26327F 100%);
+}
+
+body {
+    background: var(--degrade-azul);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    height: auto; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--fonte-principal);
+}
+
+/* --- CARD PRINCIPAL --- */
+main {
+    background-color: var(--neutro);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    border-radius: 16px;
+    border-top: 5px solid var(--cor-primaria); /* Detalhe de cor */
+    width: 100%;
+    max-width: 440px; 
+    margin: 32px 16px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}

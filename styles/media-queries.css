@@ -1,0 +1,34 @@
+/* --- MEDIA QUERY (Desktop) --- */
+@media (min-width: 500px) {
+    main {
+        width: 440px; 
+        margin: 64px auto;
+        padding: 56px;
+    }
+
+    form {
+        width: 307px; 
+    }
+    
+    /* Desktop: Lado a lado */
+    .input-container {
+        flex-direction: row; 
+        width: 307px; 
+    }
+
+    .input-item {
+        flex-grow: 1; 
+        width: auto; 
+    }
+
+    .input-qtd {
+        width: 80px; 
+        text-align: center; 
+        padding: 12px; 
+        flex-shrink: 0; 
+    }
+    
+    .button-item {
+        width: 307px; 
+    }
+}
